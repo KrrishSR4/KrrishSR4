@@ -58,6 +58,7 @@ SRE        ▰▰▰▰▰▰▰▰▰▱ 90%
 <p align="center">
   <img src="./architecture.svg" width="100%" />
 </p>
+
 ---
 
  <h1 align="center">GitHub Stats</h1>
